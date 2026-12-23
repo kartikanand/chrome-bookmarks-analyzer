@@ -1,5 +1,7 @@
 # Bookmark Stats
 
+**Live site: https://kartikanand.github.io/chrome-bookmarks-analyzer/**
+
 See which websites you bookmark the most: your top sites as hanging ribbons, an index of every site,
 pages you saved twice, and links still on plain `http`. Everything is counted in your browser.
 
@@ -42,4 +44,4 @@ npm test
 ## Publishing the website
 
 `.github/workflows/site.yml` tests every pull request and publishes `app/` to GitHub Pages from
-`main`. Turn it on once under **Settings → Pages → Source: GitHub Actions**.
+`main`.
