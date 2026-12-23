@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types bookmarks-file">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="See which websites you bookmark the most. Everything is counted in your browser.">
+  <title>Bookmark Stats</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <p class="mark">Bookmark Stats</p>
+    <p>Counted on your device. Nothing is uploaded.</p>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Where do your bookmarks point?</h1>
+
+      <p id="browser" hidden>
+        Reading the bookmarks in this browser.
+        <button type="button" id="reload" class="quiet">Read them again</button>
+      </p>
+
+      <form id="paste">
+        <label for="urls">Paste some links, one per line</label>
+        <textarea id="urls" rows="6" spellcheck="false" autocomplete="off" placeholder="https://example.com/an-article"></textarea>
+        <div class="actions">
+          <button type="submit">Count these links</button>
+          <button type="button" id="sample" class="quiet">Try sample links</button>
+          <label class="file">
+            <input type="file" id="file" accept=".html,.htm,.txt,text/html,text/plain">
+            <span>Open a bookmarks file</span>
+          </label>
+        </div>
+        <p class="hint">To get your file from Chrome: Bookmark manager, ⋮ menu, Export bookmarks. You can also drop it onto this page.</p>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+
+    <div id="results" hidden>
+      <section class="summary" aria-labelledby="headline">
+        <h2 id="headline"></h2>
+        <p id="notes"></p>
+      </section>
+
+      <section aria-labelledby="ribbons-title">
+        <h3 id="ribbons-title"></h3>
+        <ol id="ribbons"></ol>
+      </section>
+
+      <section aria-labelledby="index-title">
+        <h3 id="index-title">Index of sites</h3>
+        <search>
+          <form id="filters">
+            <label>Find <input type="search" id="find" autocomplete="off"></label>
+            <fieldset>
+              <legend>Show</legend>
+              <label><input type="radio" name="show" value="all" checked> Everything</label>
+              <label><input type="radio" name="show" value="repeated"> Saved twice</label>
+              <label><input type="radio" name="show" value="insecure"> Plain http</label>
+            </fieldset>
+          </form>
+        </search>
+        <div id="index"></div>
+        <p id="nothing" hidden>Nothing matches.</p>
+      </section>
+    </div>
+    <noscript><p>This page needs JavaScript to count your links.</p></noscript>
+  </main>
+</body>
+</html>

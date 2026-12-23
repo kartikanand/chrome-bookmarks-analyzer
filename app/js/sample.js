@@ -1,0 +1,33 @@
+// Made-up bookmarks so the page can be tried without any of your own.
+export const SAMPLE = `
+https://github.com/torvalds/linux
+https://github.com/sqlite/sqlite
+https://github.com/neovim/neovim
+https://github.com/python/cpython
+https://github.com/nodejs/node
+https://github.com/neovim/neovim#readme
+https://developer.mozilla.org/en-US/docs/Web/CSS/nesting
+https://developer.mozilla.org/en-US/docs/Web/API/URL
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details
+https://developer.mozilla.org/en-US/docs/Web/CSS/container
+https://en.wikipedia.org/wiki/Bookmark
+https://en.wikipedia.org/wiki/Index_(publishing)
+https://en.wikipedia.org/wiki/Commonplace_book
+https://en.wikipedia.org/wiki/Bookmark
+https://news.ycombinator.com/item?id=1
+https://news.ycombinator.com/item?id=8863
+https://news.ycombinator.com/item?id=121003
+https://www.youtube.com/watch?v=aaaaaaaaaaa
+https://www.youtube.com/watch?v=bbbbbbbbbbb
+https://stackoverflow.com/questions/231767
+https://stackoverflow.com/questions/11227809
+http://www.paulgraham.com/greatwork.html
+http://paulgraham.com/read.html
+https://arxiv.org/abs/1706.03762
+https://arxiv.org/abs/1512.03385
+https://www.gutenberg.org/ebooks/1342
+http://info.cern.ch/hypertext/WWW/TheProject.html
+https://archive.org/details/texts
+https://sqlite.org/lang.html
+https://web.dev/articles/baseline
+`;
